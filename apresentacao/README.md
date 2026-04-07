@@ -3,7 +3,7 @@
 
 1. Apresentação de slides
 
-[Apresentação - Vida de estudante.pdf](https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2022-1-e1-proj-web-t3-vida-de-estudante/files/8977541/Apresentacao.-.Vida.de.estudante.pdf)
+[Apresentação - Vida de estudante.pdf](file:///C:/Users/hylbe/OneDrive/%C3%81rea%20de%20Trabalho/Leadflow_Etapa1.pdf)
 
 2. Vídeo de apresentação das funcionalidades
 
