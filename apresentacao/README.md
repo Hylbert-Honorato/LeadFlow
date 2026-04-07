@@ -5,9 +5,7 @@
 
 [Apresentação - Lead Flow.pdf](file:///C:/Users/hylbe/OneDrive/%C3%81rea%20de%20Trabalho/Leadflow_Etapa1.pdf)
 
-2. Vídeo de apresentação das funcionalidades
 
-https://user-images.githubusercontent.com/100447878/175574137-6a15dff8-275c-4715-b33a-cd947f5bc64e.mp4
 
 <br>
 
