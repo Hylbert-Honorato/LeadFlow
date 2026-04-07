@@ -3,7 +3,7 @@
 
 1. Apresentação de slides
 
-[Apresentação - Vida de estudante.pdf](file:///C:/Users/hylbe/OneDrive/%C3%81rea%20de%20Trabalho/Leadflow_Etapa1.pdf)
+[Apresentação - Lead Flow.pdf](file:///C:/Users/hylbe/OneDrive/%C3%81rea%20de%20Trabalho/Leadflow_Etapa1.pdf)
 
 2. Vídeo de apresentação das funcionalidades
 
